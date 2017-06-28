@@ -108,6 +108,6 @@ Finally, the `.RUN` segment defines the dependencies over phases. Its format is 
     
 Each line of `[phase] : [phase]*;` specifies the phase dependencies. For example, `P1 : P2,P3;` denotes that `P1` depends on `P2` and `P3`, thus `P2` and `P3` must be precedent to `P1`.
 
-*** Analysis configuration.
+### Analysis configuration
 
 Analysis configuration defines options for configuring static analysis algorithm. It has the same format as the configuration file for CPAchecker. The available options and their legal values can be referred in `/path/to/IntPTI/doc/ConfigurationOptions.txt`.
