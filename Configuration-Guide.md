@@ -5,7 +5,7 @@ In this guide, you will know how to customize IntPTI by hacking the configuratio
 IntPTI has 3-level configuration system. Details are listed as follows:
 * **Top configuration** specifies the file for phase configuration, the scheduling type, error report type, function adapter class, library function alias and stop functions.
 * **Phase configuration** specifies (1) which phases are to be used, (2) configurations for each phase and (3) the dependency relations over phases.
-* **Analyze configuration** specifies options for static analysis algorithm.
+* **Analysis configuration** specifies options for static analysis algorithm.
 
 In the following we introduce each level of configuration in detail.
 
